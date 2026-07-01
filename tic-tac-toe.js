@@ -15,4 +15,21 @@ const GameBoard = (() => {
   };
 })();
 
-// console.log(GameBoard.board);
+function gamePlayer(name) {
+  let playerName = name;
+  let playerPoints = 0;
+  const playerChoices = [];
+  const getPlayerName = () => playerName;
+  const addPlayerPoint = () => playerPoints++;
+  const getPlayerPoints = () => playerPoints;
+  const addPlayerChoice = (choice) => playerChoices.push(choice);
+  const getPlayerChoices = () => playerChoices;
+  return {
+    getPlayerName,
+    addPlayerPoint,
+    getPlayerPoints,
+    addPlayerChoice,
+    getPlayerChoices,
+  };
+}
+
