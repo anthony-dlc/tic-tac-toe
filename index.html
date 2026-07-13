@@ -7,5 +7,41 @@
     <link rel="stylesheet" href="./styles.css" />
     <script src="tic-tac-toe.js" defer></script>
   </head>
-  <body></body>
+  <body>
+    <div class="form-container">
+      <form>
+        <h2>Welcomo to Tic-Tac-Toc Game</h2>
+        <div class="input-container">
+          <label for="player01">Player Name</label>
+          <input
+            type="text"
+            id="player01"
+            name="player01"
+            required
+            placeholder="Anthony"
+          />
+        </div>
+        <div class="input-container">
+          <label for="player02">Player Name</label>
+          <input
+            type="text"
+            id="player02"
+            name="player02"
+            required
+            placeholder="Naomi"
+          />
+        </div>
+        <button type="button" class="start-game">Start Game</button>
+      </form>
+    </div>
+    <div class="show-players">
+      <p>VS</p>
+    </div>
+    <div class="player-turn">Anthony</div>
+    <div class="display-board"></div>
+    <div class="buttons-container">
+      <button type="button" class="reset-game">Reset Game</button>
+      <button type="button" class="restart-game">Restart Game</button>
+    </div>
+  </body>
 </html>
