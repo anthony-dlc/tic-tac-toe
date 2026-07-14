@@ -12,7 +12,7 @@ const gameBoard = (() => {
   return board;
 })();
 
-function Player(name) {
+const Player = (name) => {
   name = name;
   let playerSymbol;
   let playerPoints = 0;
@@ -46,9 +46,9 @@ function Player(name) {
     showPlayerName,
     executePlayerMove,
   };
-}
+};
 
-function GameControls(name01, name02) {
+const GameControls = (name01, name02) => {
   const board = gameBoard;
   let player01 = Player(name01);
   let player02 = Player(name02);
@@ -183,7 +183,7 @@ function GameControls(name01, name02) {
     resetGame,
     restartBoard,
   };
-}
+};
 
 const displayControls = (() => {
   const formContainer = document.querySelector(".form-container");
@@ -294,7 +294,6 @@ const displayControls = (() => {
         const validGameTie = game.verifyGameWasTied();
         if (validGameTie === true) {
           game.changeGameWasTied();
-          // alert("Game was tied");
           disableAllCells = true;
           playerTurnContainer.textContent = `Tied Game!!`;
         } else {
@@ -322,10 +321,8 @@ const displayControls = (() => {
       alert("Fill all campus");
       if (player01.value === "") {
         player01.focus();
-        console.log("Este es player01 vacio");
       } else {
         player02.focus();
-        console.log("Este es player02 vacio");
       }
     }
   });

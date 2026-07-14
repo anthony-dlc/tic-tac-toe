@@ -26,7 +26,6 @@ body {
   display: grid;
   justify-items: center;
   align-items: center;
-  /* display: none; */
 }
 
 form {
@@ -39,7 +38,6 @@ form {
 }
 
 form h2 {
-  /* background-color: lightgreen; */
   text-align: center;
   padding: 4px;
   margin-bottom: 4px;
@@ -91,7 +89,6 @@ form h2 {
 .show-players {
   margin: auto;
   margin-top: 32px;
-  /* background-color: lightblue; */
   display: grid;
   grid-template-columns: 1fr 30px 1fr;
   justify-items: center;
@@ -100,7 +97,6 @@ form h2 {
 }
 
 .player-turn {
-  /* background-color: lightcoral; */
   text-align: center;
   font-size: 1.2rem;
   margin-top: 16px;
@@ -122,7 +118,6 @@ form h2 {
 }
 
 .display-board .cell {
-  /* background-color: lightcoral; */
   background-color: var(--bg-color);
   border: none;
   cursor: pointer;
@@ -149,4 +144,18 @@ form h2 {
   border: none;
   box-shadow: 0 0 15px 4px #0000001f;
   display: none;
+}
+
+@media (max-width: 400px) {
+  form {
+    max-width: 300px;
+  }
+
+  form h2 {
+    font-size: 1.2rem;
+  }
+
+  input[type="text"] {
+    font-size: 16px;
+  }
 }
